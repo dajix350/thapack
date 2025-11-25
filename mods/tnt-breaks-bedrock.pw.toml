@@ -1,0 +1,13 @@
+name = "TNT Breaks Bedrock"
+filename = "tntbreaksbedrock-1.21.10-3.6.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/eU2O6Xp1/versions/pJwDXais/tntbreaksbedrock-1.21.10-3.6.jar"
+hash-format = "sha512"
+hash = "b83fe04754265f42bc0eb2acd4ec6d3a9dcf52a6b3b478b58b92615c05987860a38e3c2903f17776e0d23bc83a2ef7c7a88b30508384f0c28ef67e8b341a4cbb"
+
+[update]
+[update.modrinth]
+mod-id = "eU2O6Xp1"
+version = "pJwDXais"

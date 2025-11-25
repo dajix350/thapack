@@ -1,0 +1,13 @@
+name = "Resource Backpack's"
+filename = "resource_backpacks-fabric-1.21.10-1.3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/t8iyhYu7/versions/H6Q0TjxK/resource_backpacks-fabric-1.21.10-1.3.0.jar"
+hash-format = "sha512"
+hash = "e145ea1f94b603bbf29e836d81c79ce8b01aca41710b49061fb9df3ee921142b5bb66b7c1ceabd1c42a69ca15fed4aca016e47ab4607d89589c5ec800ad73a3d"
+
+[update]
+[update.modrinth]
+mod-id = "t8iyhYu7"
+version = "H6Q0TjxK"

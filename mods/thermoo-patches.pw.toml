@@ -1,0 +1,13 @@
+name = "Thermoo Patches"
+filename = "thermoo-patches-3.8.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TYRF9nUy/versions/fX4uPUfk/thermoo-patches-3.8.1.jar"
+hash-format = "sha512"
+hash = "571035c269e8f588817e8bd46ad40b9a6a492686e999a00056be45408510d69a6e7ec6ae1227ec6a9e71f1811934e295843278b1dd9762001b51e67eaf4ca0fe"
+
+[update]
+[update.modrinth]
+mod-id = "TYRF9nUy"
+version = "fX4uPUfk"

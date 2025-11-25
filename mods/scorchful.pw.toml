@@ -1,0 +1,13 @@
+name = "Scorchful"
+filename = "scorchful-0.16.2+1.21.10.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SZQ5qcdn/versions/vfT6qUjL/scorchful-0.16.2%2B1.21.10.jar"
+hash-format = "sha512"
+hash = "46486d9f02a76a4fee637e5fe10e70c93e132a21531aeaef90c6ef1ef522abc13d076ea9e5e364932b8e38328bf3b585ba015f12695d1f573d6ab200dd0d61d8"
+
+[update]
+[update.modrinth]
+mod-id = "SZQ5qcdn"
+version = "vfT6qUjL"

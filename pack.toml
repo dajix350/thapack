@@ -1,0 +1,13 @@
+name = "A Witty Name"
+author = "Dajix"
+version = "0.0.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "d816287b4371c6594237d929192bb5ea63a63416c0d068a582c21eaab273e7b6"
+
+[versions]
+fabric = "0.18.0"
+minecraft = "1.21.10"

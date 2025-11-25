@@ -1,0 +1,13 @@
+name = "Resource Config API"
+filename = "resourceconfigapi-fabric-1.21.10-3.8.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/69TY9iyJ/versions/XsfzQ70D/resourceconfigapi-fabric-1.21.10-3.8.1.jar"
+hash-format = "sha512"
+hash = "00a05e2bdd3a00be53e61110f8bd2ca01dcdf87eb37b0479d8073a5f48bae2c798c000916779497da0db54e4c2c14ec551b903f2ecdce6683c035359ee796594"
+
+[update]
+[update.modrinth]
+mod-id = "69TY9iyJ"
+version = "XsfzQ70D"

@@ -1,0 +1,13 @@
+name = "Macaw's Oh The Biomes You'll Go / We've Gone"
+filename = "mcwbyg-fabric-1.21.4-1.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/s4B19O5h/versions/TYLa6JiW/mcwbyg-fabric-1.21.4-1.4.jar"
+hash-format = "sha512"
+hash = "1dfaaa508f345946f7c2f3b150eea432c65f70c444ebb16d9e073a12e6f70542e7cfbc7feb6571f20b51b9a37998d53a61cc35b7856961faf7077bfba2f72bd7"
+
+[update]
+[update.modrinth]
+mod-id = "s4B19O5h"
+version = "TYLa6JiW"

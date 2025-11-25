@@ -1,0 +1,13 @@
+name = "Immersive Storms"
+filename = "immersive-storms-1.3.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/SdJDElEu/versions/FrbWed93/immersive-storms-1.3.0.jar"
+hash-format = "sha512"
+hash = "d40218a55a1d317292c251894a24d2f75f18b86709ba0a59165fc635f85ab8efbb71965b2709506f09a4443a8495f46aa8ece95a33921a535d49e4ac50bef915"
+
+[update]
+[update.modrinth]
+mod-id = "SdJDElEu"
+version = "FrbWed93"

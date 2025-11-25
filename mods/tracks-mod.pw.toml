@@ -1,0 +1,13 @@
+name = "Tracks"
+filename = "tracks-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gNatbNVC/versions/VixsiQlP/tracks-1.0.0.jar"
+hash-format = "sha512"
+hash = "c708be7acdecb12ed9cf67d381120684b301a8852a3577a861ef9850b5e36d354c7b69ab55e3df201f8f58575d4471a2c3cdfe5f9460fb32bbd5038715924cdb"
+
+[update]
+[update.modrinth]
+mod-id = "gNatbNVC"
+version = "VixsiQlP"

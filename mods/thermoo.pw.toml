@@ -1,0 +1,13 @@
+name = "Thermoo"
+filename = "thermoo-8.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9TbXlAut/versions/9ZgP4Lm8/thermoo-8.1.0.jar"
+hash-format = "sha512"
+hash = "4caa6bc874a43b87980af533a8f0aecd8df5d723ac3f95c30eafe07baabc43e671624e8695a3664b3ee4c55821b192b9a17e34935b94270d1d38460e413c1df3"
+
+[update]
+[update.modrinth]
+mod-id = "9TbXlAut"
+version = "9ZgP4Lm8"

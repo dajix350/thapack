@@ -1,0 +1,13 @@
+name = "Macaw's Biomes O' Plenty"
+filename = "mcwbiomesoplenty-fabric-1.21.10-1.4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Tanquv9C/versions/BTNwhyEO/mcwbiomesoplenty-fabric-1.21.10-1.4.1.jar"
+hash-format = "sha512"
+hash = "447526fd3203e5548fe092f2a9612670a575b8d604caaa91a23b5baaaf0ca20f960745d9d23c3c269d74903b19cd0e75bfa1f15473ef03ef04b4537c88205291"
+
+[update]
+[update.modrinth]
+mod-id = "Tanquv9C"
+version = "BTNwhyEO"

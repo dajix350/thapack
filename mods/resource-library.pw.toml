@@ -1,0 +1,13 @@
+name = "Resource Library"
+filename = "resourcelibrary-fabric-1.21.10-2.9.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XLhounCW/versions/73aiehck/resourcelibrary-fabric-1.21.10-2.9.2.jar"
+hash-format = "sha512"
+hash = "0adb7c1ca317ed80a57106a959ec203daba68fc2933397317e91ff37641b009e4b7783e4726dd944258830ac10f917e29db31bd790a12013ee8620dfb75c691c"
+
+[update]
+[update.modrinth]
+mod-id = "XLhounCW"
+version = "73aiehck"
